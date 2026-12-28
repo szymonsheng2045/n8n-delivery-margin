@@ -4,6 +4,8 @@ A batch can cost less than your daily budget and still lose money. This workflow
 
 **[Download the n8n workflow](https://github.com/szymonsheng2045/n8n-delivery-margin/releases/download/v1.0.0/workflow.json)** · [Replay the same 14 days in your browser](https://a2a-crucible.xyz/monitor/#gh-margin-readme) · [Input CSV](examples/14-day-example.csv) · [Expected JSON](examples/expected.json)
 
+[Run the six boundary tests](https://szymonsheng2045.github.io/n8n-delivery-margin/) to compare zero, missing, break-even and 66 vs. 67 accepted leads without installing n8n.
+
 ## Run it
 
 1. Import `workflow.json` with [Import from File](https://docs.n8n.io/workflows/export-import/) and click **Execute workflow**. No credentials, packages or AI calls are needed in n8n.
