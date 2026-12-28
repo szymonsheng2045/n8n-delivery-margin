@@ -100,3 +100,6 @@ test('check every integer-cent cost up to $40 for one batch against integer arit
     );
   }
 });
+test('browser example includes the same audited function', () => {
+  assert.equal(fs.readFileSync('docs/audit.js','utf8').split('\n').slice(1).join('\n').trim(),run.toString());
+});
